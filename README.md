@@ -2,19 +2,19 @@
 
 ![Optivexa hero](assets/hero.png)
 
-**Optivexa** est un service d'optimisation Windows présenté sur [optivexa.fr](https://optivexa.fr).
+**Optivexa** is a Windows optimization service showcased on [optivexa.fr](https://optivexa.fr).
 
-## Présentation
+## Overview
 
 > Your PC deserves to run at its best level
 
-Optivexa analyse et optimise en profondeur les paramètres Windows : démarrage plus rapide, fluidité restaurée, système mieux configuré, avec un rapport détaillé inclus.
+Optivexa performs an in-depth analysis and optimization of Windows settings: faster startup, restored fluidity, a better configured system, with a detailed report included.
 
-- **Offre** : paiement unique, 5,99 €
-- **Compatibilité** : Windows 10, Windows 11, Intel, AMD, NVIDIA
-- **Sécurité** : SSL Secure, conforme GDPR
+- **Offer**: one-time payment, €5.99
+- **Compatibility**: Windows 10, Windows 11, Intel, AMD, NVIDIA
+- **Security**: SSL Secure, GDPR compliant
 
-## Navigation du site
+## Site Navigation
 
 - Services
 - Pricing
@@ -22,6 +22,6 @@ Optivexa analyse et optimise en profondeur les paramètres Windows : démarrage 
 - FAQ
 - Contact
 
-## Licence / Note
+## License / Note
 
-Ce dépôt est une vitrine (capture d'écran + description) du site [optivexa.fr](https://optivexa.fr). Il ne contient pas le code source du site.
+This repository is a showcase (screenshot + description) of the [optivexa.fr](https://optivexa.fr) website. It does not contain the site's source code.
